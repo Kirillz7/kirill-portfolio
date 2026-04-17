@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кирилл | Tech & Edu — технологии и образование</title>
+
+    <!-- ↓↓↓ ДОБАВЬТЕ ЭТИ СТРОЧКИ ЗДЕСЬ ↓↓↓ -->
+    <meta name="description" content="Кирилл | Tech & Edu — технологии и образование. Подготовка к ЕГЭ, разработка, Telegram-боты, техника Apple.">
+    <meta name="keywords" content="ЕГЭ подготовка, разработка сайтов, Telegram бот, техника Apple, репетитор, программирование">
+    <meta name="author" content="Кирилл">
+    <meta property="og:title" content="Кирилл | Tech & Edu">
+    <meta property="og:description" content="Решаю задачи на стыке IT и образования">
+    <meta property="og:image" content="images/profile.jpg">
+    <meta property="og:url" content="https://kirill-tech-edu.ru">
+    <meta property="og:type" content="website">
+    <!-- ↑↑↑ КОНЕЦ ДОБАВЛЕНИЯ ↑↑↑ -->
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@300;400&display=swap" rel="stylesheet">
+    
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="images/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon/favicon-16x16.png">
+    <link rel="manifest" href="images/site.webmanifest">
+    <link rel="icon" href="images/favicon/favicon.ico">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <a href="#home" class="logo">
+                    <i class="fas fa-bolt"></i>
+                    <span>Кирилл | Tech & Edu</span>
+                </a>
+                
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">Главная</a></li>
+                    <li><a href="#about" class="nav-link">Обо мне</a></li>
+                    <li><a href="#projects" class="nav-link">Проекты</a></li>
+                    <li><a href="#education" class="nav-link">Образование</a></li>
+                    <li><a href="#contacts" class="nav-link">Контакты</a></li>
+                    <li><a href="https://t.me/KirillTechBot" target="_blank" class="nav-btn">Мой бот <i class="fab fa-telegram"></i></a></li>
+                </ul>
+                
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero" style="background: linear-gradient(rgba(26, 26, 46, 0.85), rgba(26, 26, 46, 0.9)), url('images/hero-bg.jpg') center/cover no-repeat;">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h4 class="hero-subtitle">Технологии × Образование</h4>
+                    <h1 class="hero-title">Решаю задачи на стыке <span class="highlight">IT</span> и <span class="highlight">Edu</span></h1>
+                    <p class="hero-description">
+                        Меня зовут Кирилл. Я совмещаю несколько проектов, помогая решать задачи в сферах технологий 
+                        и образования максимально эффективно. От подбора техники Apple до подготовки к ЕГЭ на 90+ баллов.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">Мои проекты</a>
+                        <a href="#contacts" class="btn btn-secondary">Связаться</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <h3>18</h3>
+                            <p>лет</p>
+                        </div>
+                        <div class="stat">
+                            <h3>96+</h3>
+                            <p>баллов ЕГЭ</p>
+                        </div>
+                        <div class="stat">
+                            <h3>4</h3>
+                            <p>проекта</p>
+                        </div>
+                        <div class="stat">
+                            <h3>24/7</h3>
+                            <p>бот онлайн</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-placeholder">
+                        <div class="tech-icons">
+                            <i class="fab fa-apple"></i>
+                            <i class="fas fa-code"></i>
+                            <i class="fas fa-shield-alt"></i>
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="floating-card card-1">
+                            <i class="fab fa-telegram"></i>
+                            <p>Telegram бот</p>
+                        </div>
+                        <div class="floating-card card-2">
+                            <i class="fas fa-chart-line"></i>
+                            <p>Рост на 30%</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">Мой подход</h2>
+            <p class="section-subtitle">Эффективность, автоматизация и индивидуальные решения</p>
+            
+            <div class="about-content">
+                <div class="about-image-container">
+                    <div class="about-image">
+                        <img src="images/profile.jpg" alt="Кирилл - специалист в технологиях и образовании" class="profile-photo" onerror="this.src='https://placehold.co/400x400/4361ee/ffffff?text=Кирилл+Tech&Edu'">
+                        <div class="photo-badge">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Online</span>
+                        </div>
+                    </div>
+                    <div class="about-cards">
+                        <div class="skill-card">
+                            <h4><i class="fas fa-microchip"></i> Технологии</h4>
+                            <ul>
+                                <li>Python / Aiogram</li>
+                                <li>Веб-разработка</li>
+                                <li>Тестирование ПО</li>
+                                <li>Автоматизация</li>
+                            </ul>
+                        </div>
+                        <div class="skill-card">
+                            <h4><i class="fas fa-graduation-cap"></i> Образование</h4>
+                            <ul>
+                                <li>Подготовка к ЕГЭ/ОГЭ</li>
+                                <li>Математика / Физика</li>
+                                <li>Информатика</li>
+                                <li>Методика преподавания</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-text">
+                    <h3>Привет! Я Кирилл</h3>
+                    <p>
+                        В 18 лет я уже создаю цифровые продукты, помогаю выбирать технику и готовлю к экзаменам. 
+                        Мой секрет — в системном подходе и любви к автоматизации рутины.
+                    </p>
+                    <p>
+                        Работал тестировщиком в Альфа-Банке, поэтому знаю, как создавать надёжные решения. 
+                        Создал многофункционального Telegram-бота, который экономит мне 4 часа в день и делает 
+                        взаимодействие с клиентами мгновенным.
+                    </p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <i class="fas fa-rocket"></i>
+                            <div>
+                                <h4>Быстрый старт</h4>
+                                <p>От идеи до реализации за минимальное время</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-cogs"></i>
+                            <div>
+                                <h4>Автоматизация</h4>
+                                <p>Убираю рутину через технологии</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-user-graduate"></i>
+                            <div>
+                                <h4>Личный опыт</h4>
+                                <p>Сам сдал ЕГЭ на 90+ баллов</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="experience">
+                        <h4><i class="fas fa-briefcase"></i> Опыт работы</h4>
+                        <div class="experience-item">
+                            <div class="experience-title">
+                                <h5>Тестировщик</h5>
+                                <span class="experience-period">2024</span>
+                            </div>
+                            <p class="experience-company">Альфа-Банк</p>
+                            <p class="experience-description">Участвовал в проверке качества веб- и мобильных приложений. Этот опыт помогает создавать надёжные, оттестированные решения.</p>
+                        </div>
+                        
+                        <div class="experience-item">
+                            <div class="experience-title">
+                                <h5>Репетитор</h5>
+                                <span class="experience-period">2024-н.в.</span>
+                            </div>
+                            <p class="experience-company">Онлайн-школа «Умскул»</p>
+                            <p class="experience-description">Готовлю к ЕГЭ по математике, физике и информатике. Знаю систему изнутри и учу тому, что действительно пригодится на экзамене.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Мои проекты</h2>
+            <p class="section-subtitle">4 направления, которые я развиваю одновременно</p>
+            
+            <div class="projects-grid">
+                <!-- Project 1: Apple -->
+                <div class="project-card" data-category="tech">
+                    <div class="project-image">
+                        <img src="images/project-apple.jpg" alt="Техника Apple" onerror="this.src='https://placehold.co/600x400/1a1a2e/ffffff?text=Техника+Apple'">
+                    </div>
+                    <div class="project-icon">
+                        <i class="fab fa-apple"></i>
+                    </div>
+                    <h3>Техника Apple</h3>
+                    <p>Профессиональный подбор и продажа iPhone, Mac, iPad. Помогаю выбрать нужную модель, оценить состояние и избежать переплат.</p>
+                    <div class="project-links">
+                        <a href="https://t.me/apple_logic_k" target="_blank"><i class="fab fa-telegram"></i> Канал</a>
+                        <a href="https://www.avito.ru/brands/18bc7db60d4b65dccef79cb4f77d679a" target="_blank"><i class="fas fa-shopping-cart"></i> Avito</a>
+                    </div>
+                    <div class="project-contacts">
+                        <p><i class="fas fa-comment"></i> @zerukirill</p>
+                        <p><i class="fas fa-phone"></i> +7 (999) 963-22-00</p>
+                    </div>
+                </div>
+                
+                <!-- Project 2: Development -->
+                <div class="project-card" data-category="dev">
+                    <div class="project-image">
+                        <img src="images/project-dev.jpg" alt="Разработка сайтов и приложений" onerror="this.src='https://placehold.co/600x400/4361ee/ffffff?text=Разработка'">
+                    </div>
+                    <div class="project-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Разработка</h3>
+                    <p>Создаю сайты и приложения под ключ — от идеи до готового продукта. Опыт работы тестировщиком в Альфа-Банке помогает создавать надёжные решения.</p>
+                    <div class="project-links">
+                        <a href="https://t.me/dev_ot_kirilla" target="_blank"><i class="fab fa-telegram"></i> Кейсы</a>
+                        <a href="#contacts"><i class="fas fa-briefcase"></i> Заказать</a>
+                    </div>
+                    <div class="project-contacts">
+                        <p><i class="fas fa-comment"></i> @zerukirill</p>
+                        <p><i class="fas fa-phone"></i> +7 (999) 963-22-00</p>
+                    </div>
+                </div>
+                
+                <!-- Project 3: VPN -->
+                <div class="project-card" data-category="tech">
+                    <div class="project-image">
+                        <img src="images/project-vpn.jpg" alt="VPN-сервис" onerror="this.src='https://placehold.co/600x400/7209b7/ffffff?text=VPN+Сервис'">
+                    </div>
+                    <div class="project-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>VPN-сервис</h3>
+                    <p>Надёжные VPN-подписки с защитой и стабильной скоростью. Автоматическая оплата и настройка. Идеально для учёбы, работы и безопасного серфинга.</p>
+                    <div class="project-pricing">
+                        <span>от 132 ₽/мес</span>
+                        <small>Настройка входит в стоимость</small>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://t.me/vpn_kirill" target="_blank"><i class="fab fa-telegram"></i> Подробнее</a>
+                        <a href="https://t.me/KirillTechBot" target="_blank"><i class="fas fa-robot"></i> Купить в боте</a>
+                    </div>
+                </div>
+                
+                <!-- Project 4: Bot -->
+                <div class="project-card featured" data-category="dev">
+                    <div class="project-badge">Флагман</div>
+                    <div class="project-image">
+                        <img src="images/bot-screenshot.png" alt="Telegram бот @KirillProjectsBot" onerror="this.src='https://placehold.co/600x400/f72585/ffffff?text=Telegram+Бот'">
+                    </div>
+                    <div class="project-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>Telegram-бот</h3>
+                    <p>Умный бот — единая точка входа для всех проектов. Автоматическая продажа VPN, AI-помощник, связь со мной. Экономит 4 часа в день.</p>
+                    <div class="project-features">
+                        <span><i class="fas fa-bolt"></i> Авто-продажи</span>
+                        <span><i class="fas fa-brain"></i> AI-помощник</span>
+                        <span><i class="fas fa-database"></i> База клиентов</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://t.me/KirillTechBot" target="_blank" class="btn bot-button">
+                            <i class="fab fa-telegram"></i> Попробовать бота
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education">
+        <div class="container">
+            <h2 class="section-title">Образование</h2>
+            <p class="section-subtitle">Готовлю к ЕГЭ по математике, физике и информатике</p>
+            
+            <div class="education-content">
+                <div class="education-results">
+                    <h3>Мои результаты ЕГЭ-2025</h3>
+                    <div class="results-grid">
+                        <div class="result-item">
+                            <div class="result-subject">Информатика</div>
+                            <div class="result-score">96</div>
+                            <div class="result-bar">
+                                <div class="bar-fill" style="width: 96%"></div>
+                            </div>
+                        </div>
+                        <div class="result-item">
+                            <div class="result-subject">Математика</div>
+                            <div class="result-score">92</div>
+                            <div class="result-bar">
+                                <div class="bar-fill" style="width: 92%"></div>
+                            </div>
+                        </div>
+                        <div class="result-item">
+                            <div class="result-subject">Физика</div>
+                            <div class="result-score">94</div>
+                            <div class="result-bar">
+                                <div class="bar-fill" style="width: 94%"></div>
+                            </div>
+                        </div>
+                        <div class="result-item">
+                            <div class="result-subject">Русский</div>
+                            <div class="result-score">98</div>
+                            <div class="result-bar">
+                                <div class="bar-fill" style="width: 98%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="education-image">
+                        <img src="images/project-edu.jpg" alt="Подготовка к ЕГЭ" onerror="this.src='https://placehold.co/600x300/4cc9f0/1a1a2e?text=Подготовка+к+ЕГЭ'">
+                    </div>
+                    
+                    <div class="education-features">
+                        <div class="edu-feature">
+                            <i class="fas fa-chalkboard-teacher"></i>
+                            <h4>Работаю в «Умскул»</h4>
+                            <p>Знаю систему изнутри</p>
+                        </div>
+                        <div class="edu-feature">
+                            <i class="fas fa-headset"></i>
+                            <h4>Поддержка 24/7</h4>
+                            <p>Отвечаю в общем чате</p>
+                        </div>
+                        <div class="edu-feature">
+                            <i class="fas fa-chart-line"></i>
+                            <h4>Индивидуальный план</h4>
+                            <p>Для каждого ученика</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="education-form">
+                    <h3>Бесплатная диагностика</h3>
+                    <p class="form-subtitle">30 минут + план обучения</p>
+                    
+                    <form id="educationForm" class="contact-form">
+                        <div class="form-group">
+                            <input type="text" placeholder="Ваше имя" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Телефон или Telegram" required>
+                        </div>
+                        <div class="form-group">
+                            <select required>
+                                <option value="" disabled selected>Выберите предмет</option>
+                                <option value="math">Математика</option>
+                                <option value="physics">Физика</option>
+                                <option value="informatics">Информатика</option>
+                                <option value="other">Другой предмет</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Ваши цели и текущий уровень" rows="3"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i> Записаться
+                        </button>
+                        <p class="form-note">Напишу в Telegram в течение 1 часа</p>
+                    </form>
+                    
+                    <div class="channels">
+                        <h4>Полезные каналы</h4>
+                        <a href="https://t.me/zadachi_na_90" target="_blank" class="channel-link">
+                            <i class="fab fa-telegram"></i> «Задачи на 90+»
+                        </a>
+                        <a href="https://t.me/+iMr2P2Gqw3YyODUy" target="_blank" class="channel-link secondary">
+                            <i class="fas fa-blog"></i> Личный блог
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacts Section -->
+    <section id="contacts" class="contacts">
+        <div class="container">
+            <h2 class="section-title">Контакты</h2>
+            <p class="section-subtitle">Telegram — предпочтительный и самый быстрый способ связи</p>
+            
+            <div class="contacts-content">
+                <div class="contact-methods">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fab fa-telegram"></i>
+                        </div>
+                        <h4>Telegram</h4>
+                        <p>Основной канал связи</p>
+                        <a href="https://t.me/zerukirill" target="_blank" class="contact-link">@zerukirill</a>
+                        <p class="contact-note">Отвечаю быстрее всего</p>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <h4>WhatsApp</h4>
+                        <p>Для голосовых и звонков</p>
+                        <a href="https://wa.me/79999632200" target="_blank" class="contact-link">+7 (999) 963-22-00</a>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fab fa-vk"></i>
+                        </div>
+                        <h4>ВКонтакте</h4>
+                        <p>Соцсеть для общения</p>
+                        <a href="https://vk.ru/zerukirill" target="_blank" class="contact-link">vk.ru/zerukirill</a>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <h4>Автоматический бот</h4>
+                        <p>Круглосуточно</p>
+                        <a href="https://t.me/KirillTechBot" target="_blank" class="contact-link">@KirillTechBot</a>
+                        <p class="contact-note">Оплата VPN, AI-помощник</p>
+                    </div>
+                </div>
+                
+                <div class="contact-info">
+                    <h3>Универсальный контакт</h3>
+                    <p class="contact-description">По любым вопросам ко мне лично:</p>
+                    <div class="universal-contact">
+                        <i class="fab fa-telegram"></i>
+                        <div>
+                            <h4>Telegram: @zerukirill</h4>
+                            <p>Предпочтительный и самый быстрый способ связи по любым вопросам</p>
+                        </div>
+                    </div>
+                    
+                    <div class="working-hours">
+                        <h4><i class="fas fa-clock"></i> Время ответа</h4>
+                        <div class="time-item">
+                            <strong>Бот:</strong> 24/7 (автоматические ответы и продажи)
+                        </div>
+                        <div class="time-item">
+                            <strong>Я лично:</strong> 10:00–22:00 МСК (обычно в течение 5-15 минут)
+                        </div>
+                    </div>
+                    
+                    <div class="additional-links">
+                        <h4><i class="fas fa-link"></i> Полезные ссылки</h4>
+                        <div class="links-grid">
+                            <a href="https://t.me/+iMr2P2Gqw3YyODUy" target="_blank"><i class="fas fa-blog"></i> Личный блог</a>
+                            <a href="https://t.me/dev_ot_kirilla" target="_blank"><i class="fas fa-laptop-code"></i> Разработка</a>
+                            <a href="https://t.me/apple_logic_k" target="_blank"><i class="fab fa-apple"></i> Техника Apple</a>
+                            <a href="https://t.me/zadachi_na_90" target="_blank"><i class="fas fa-graduation-cap"></i> Образование</a>
+                            <a href="https://t.me/vpn_kirill" target="_blank"><i class="fas fa-shield-alt"></i> VPN-сервис</a>
+                            <a href="https://www.avito.ru/brands/18bc7db60d4b65dccef79cb4f77d679a" target="_blank"><i class="fas fa-shopping-cart"></i> Avito (техника)</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#home" class="logo">
+                        <i class="fas fa-bolt"></i>
+                        <span>Кирилл | Tech & Edu</span>
+                    </a>
+                    <p class="footer-description">Технологии и образование для максимальной эффективности</p>
+                    <div class="social-links">
+                        <a href="https://t.me/zerukirill" target="_blank" title="Telegram"><i class="fab fa-telegram"></i></a>
+                        <a href="https://vk.ru/zerukirill" target="_blank" title="ВКонтакте"><i class="fab fa-vk"></i></a>
+                        <a href="https://wa.me/79999632200" target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                        <a href="https://github.com/Kirillz7" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Проекты</h4>
+                        <a href="#projects">Техника Apple</a>
+                        <a href="#projects">Разработка</a>
+                        <a href="#projects">VPN-сервис</a>
+                        <a href="#projects">Telegram-бот</a>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4>Образование</h4>
+                        <a href="#education">Подготовка к ЕГЭ</a>
+                        <a href="#education">Мои результаты</a>
+                        <a href="#education">Бесплатная диагностика</a>
+                        <a href="https://t.me/zadachi_na_90" target="_blank">Канал с разборами</a>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4>Связь</h4>
+                        <a href="#contacts">Контакты</a>
+                        <a href="#contacts">Telegram</a>
+                        <a href="#contacts">WhatsApp</a>
+                        <a href="#contacts">Бот</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear">2025</span> Кирилл | Tech & Edu. Все права защищены.</p>
+                <p>Сайт обновлён: февраль 2025 | Версия 2.0</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>
